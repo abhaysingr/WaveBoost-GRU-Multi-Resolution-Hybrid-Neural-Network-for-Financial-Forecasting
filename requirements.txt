@@ -1,0 +1,10 @@
+numpy
+pandas
+yfinance
+PyWavelets
+antropy
+xgboost
+scikit-learn
+tensorflow
+matplotlib
+seaborn
