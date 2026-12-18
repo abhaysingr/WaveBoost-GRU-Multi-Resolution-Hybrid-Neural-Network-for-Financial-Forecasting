@@ -41,8 +41,8 @@ The project is designed to be run in a Jupyter Notebook or a similar environment
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/your-username/your-repository.git
-    cd your-repository
+    git clone https://github.com/abhaysingr/WaveBoost-GRU-Multi-Resolution-Hybrid-Neural-Network-for-Financial-Forecasting.git
+    cd WaveBoost-GRU-Multi-Resolution-Hybrid-Neural-Network-for-Financial-Forecasting.git
     ```
 
 2.  **Install dependencies:**
